@@ -1,0 +1,16 @@
+{
+  "name": "sample-node-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app for CI/CD demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "author": "Frank",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "router": "^2.2.0"
+  }
+}
